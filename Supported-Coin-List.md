@@ -8,6 +8,7 @@
 |  ETHERIUM |    O   |    O   |    O   |
 |   ERC20   |    O   |    O   |    O   |
 |   RIPPLE  |    O   |    O   |    O   |
+|    EOS    |    O   |    O   |    O   |
 |  MONACOIN |        |    O   |    O   |
 | RSK(RBTC) |        |        |    O   |
 |   RRC20   |        |        |    O   |
@@ -20,6 +21,7 @@
 |  ETHERIUM |               O               |
 |   ERC20   |               O               |
 |   RIPPLE  |               O               |
+|    EOS    |                               |
 |  MONACOIN |               O               |
 | RSK(RBTC) |               O               |
 |   RRC20   |               O               |
