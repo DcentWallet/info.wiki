@@ -13,7 +13,7 @@
 | RSK(RBTC) |        |        |    O   |
 |   RRC20   |        |        |    O   |
 
-# Coin List for Application
+# Coin List for Applications
 
 |           | Android App<br> (v1.0.7 or later) |
 |:---------:|:-----------------------------:|
