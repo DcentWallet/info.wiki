@@ -1,1 +1,1 @@
-http://idcent.io | contact@iotrust.kr | IoTrust Co., Ltd.
+https://www.dcentwallet.com | contact@iotrust.kr | IoTrust Co., Ltd.
